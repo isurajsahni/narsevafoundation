@@ -1,0 +1,207 @@
+/* Home page */
+.hero {
+  position: relative;
+  min-height: 70vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 100px 24px 80px;
+  overflow: hidden;
+}
+
+@media (max-width: 768px) {
+  .hero {
+    padding: 60px 10px 60px;
+    min-height: 60vh;
+  }
+  .hero h1 { font-size: 1.75rem; }
+  .hero-tagline { font-size: 1.1rem; }
+  .hero-desc { font-size: 1rem; }
+  .initiative-cards .card,
+  .mission-cards-home .card,
+  .how-help .card { padding: 1.5rem; }
+  .impact-stats { gap: 28px; }
+  .stat-num { font-size: 2.25rem; }
+}
+
+.hero-bg {
+  position: absolute;
+  inset: 0;
+  background: var(--gradient-hero);
+  opacity: 0.12;
+}
+
+.hero-inner {
+  position: relative;
+  z-index: 1;
+}
+
+.hero h1 {
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  color: var(--blue);
+  margin-bottom: 0.5rem;
+}
+
+.hero-tagline {
+  font-family: var(--font-accent);
+  font-style: italic;
+  font-size: 1.35rem;
+  color: #333;
+  margin-bottom: 1rem;
+}
+
+.hero-desc {
+  max-width: 640px;
+  margin: 0 auto 2rem;
+  font-size: 1.1rem;
+  color: #444;
+}
+
+.hero-cta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  justify-content: center;
+}
+
+.initiative-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 24px;
+  margin-bottom: 2rem;
+}
+
+.initiative-cards .card {
+  padding: 2rem;
+  text-align: center;
+}
+
+.card-icon {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+.initiative-cards .card h3 {
+  color: var(--blue);
+  margin-bottom: 0.5rem;
+}
+
+.join-us {
+  text-align: center;
+  font-size: 1.1rem;
+  color: #555;
+}
+
+.mission-home {
+  background: var(--grey);
+}
+
+.mission-cards-home {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 24px;
+}
+
+.mission-cards-home .card {
+  padding: 2rem;
+}
+
+.mission-cards-home .card-icon {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+.mission-cards-home .card h3 {
+  color: var(--blue);
+  margin-bottom: 0.75rem;
+}
+
+.mission-cards-home .card p {
+  margin-bottom: 1.5rem;
+  color: #555;
+}
+
+.how-help .help-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 24px;
+}
+
+.how-help .card {
+  padding: 2rem;
+}
+
+.how-help .card h3 {
+  color: var(--blue);
+  margin-bottom: 0.75rem;
+}
+
+.how-help .card p {
+  margin-bottom: 1.5rem;
+  color: #555;
+}
+
+.testimonial-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 24px;
+}
+
+.testimonials blockquote {
+  padding: 2rem;
+  border-left: 4px solid var(--green);
+  font-family: var(--font-accent);
+  font-style: italic;
+}
+
+.testimonials cite {
+  display: block;
+  margin-top: 1rem;
+  font-style: normal;
+  font-size: 0.9rem;
+  color: #666;
+}
+
+.impact-stats {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 48px;
+}
+
+.stat {
+  text-align: center;
+}
+
+.stat-num {
+  display: block;
+  font-family: var(--font-heading);
+  font-size: 3rem;
+  color: var(--orange);
+  line-height: 1.2;
+}
+
+.stat-label {
+  font-size: 1rem;
+  color: #555;
+}
+
+.cta-section {
+  background: var(--grey);
+}
+
+.cta-section-inner {
+  text-align: center;
+}
+
+.cta-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+}
+
+.cta-section .btn {
+  margin: 0;
+}

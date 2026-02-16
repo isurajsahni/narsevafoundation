@@ -1,0 +1,19 @@
+# Clean URLs - hide .html on Nar Seva Foundation
+RewriteEngine On
+RewriteBase /
+
+# Redirect /index.html to /
+RewriteCond %{THE_REQUEST} \s/index\.html[\s?] [NC]
+RewriteRule ^ / [R=301,L]
+
+# Redirect any other /page.html to /page
+RewriteCond %{THE_REQUEST} \s/(.+?)\.html[\s?] [NC]
+RewriteRule ^ /%1 [R=301,L,NE]
+
+# Serve index.html for root
+RewriteRule ^$ index.html [L]
+
+# Serve .html for clean URLs when the file exists
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^([^/]+)/?$ $1.html [L]
